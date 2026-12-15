@@ -2,24 +2,13 @@
 
 > **Read-only archive of released versions of ekumanov/flarum-ext-inline-audio.** Not for installation: use [Packagist](https://packagist.org/packages/ekumanov/flarum-ext-inline-audio) or the [upstream repository](https://github.com/ekumanov/flarum-ext-inline-audio).
 
-**35** versions archived · Latest: [`v2.10.4`](https://github.com/flarchive/ekumanov-flarum-ext-inline-audio/tree/archive/v2.10.4) · License: `MIT` · Flarum: `^2.0`
+**0** versions archived · Latest: [`v2.10.5`](https://github.com/flarchive/ekumanov-flarum-ext-inline-audio/tree/archive/v2.10.5) · License: `MIT` · Flarum: `^2.0`
 
 ## Archived Versions
 
 | Version | Released | Flarum | Source |
 |---|---|---|---|
-| `v1.0.0` | 2026-03-15 | `^1.8.0` | [Browse](https://github.com/flarchive/ekumanov-flarum-ext-inline-audio/tree/archive/v1.0.0) |
-| `v1.0.1` | 2026-03-15 | `^1.8.0` | [Browse](https://github.com/flarchive/ekumanov-flarum-ext-inline-audio/tree/archive/v1.0.1) |
-| `v1.1.0` | 2026-03-17 | `^1.8.0` | [Browse](https://github.com/flarchive/ekumanov-flarum-ext-inline-audio/tree/archive/v1.1.0) |
-| `v1.1.1` | 2026-03-17 | `^1.8.0` | [Browse](https://github.com/flarchive/ekumanov-flarum-ext-inline-audio/tree/archive/v1.1.1) |
-| `v1.10.0` | 2026-05-24 | `^1.8.0` | [Browse](https://github.com/flarchive/ekumanov-flarum-ext-inline-audio/tree/archive/v1.10.0) |
-| `v1.10.1` | 2026-06-11 | `^1.8.0` | [Browse](https://github.com/flarchive/ekumanov-flarum-ext-inline-audio/tree/archive/v1.10.1) |
-| `v1.10.2` | 2026-06-11 | `^1.8.0` | [Browse](https://github.com/flarchive/ekumanov-flarum-ext-inline-audio/tree/archive/v1.10.2) |
-| `v1.2.0` | 2026-03-17 | `^1.8.0` | [Browse](https://github.com/flarchive/ekumanov-flarum-ext-inline-audio/tree/archive/v1.2.0) |
-| `v1.3.0` | 2026-03-18 | `^1.8.0` | [Browse](https://github.com/flarchive/ekumanov-flarum-ext-inline-audio/tree/archive/v1.3.0) |
-| `v1.4.0` | 2026-03-19 | `^1.8.0` | [Browse](https://github.com/flarchive/ekumanov-flarum-ext-inline-audio/tree/archive/v1.4.0) |
-
-[View all 35 versions](https://github.com/flarchive/ekumanov-flarum-ext-inline-audio/tags)
+| — | — | — | — |
 
 Catalog entry: [packages/ekumanov-flarum-ext-inline-audio.json](https://github.com/flarchive/archive-index/blob/main/packages/ekumanov-flarum-ext-inline-audio.json)
 
